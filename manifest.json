@@ -1,0 +1,10 @@
+{
+  "id": "hexiaoxiao-skill-tree",
+  "name": "技能树",
+  "version": "1.3.0",
+  "minAppVersion": "1.5.0",
+  "description": "Visualize skills as a tree and track learning progress with knowledge cards and notes.",
+  "author": "Shatter",
+  "isDesktopOnly": true,
+  "authorUrl": "https://github.com/cryptoshatter"
+}
