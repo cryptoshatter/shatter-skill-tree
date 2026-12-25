@@ -1,4 +1,4 @@
-# 技能树
+# Shatter Skill Tree（技能树）
 
 An Obsidian desktop plugin that visualizes a skill tree and provides animated knowledge cards and learning records.
 
